@@ -36,6 +36,12 @@ TextConvo is an AI orchestration platform. Instead of stitching together a messa
 | **Compliance** | TCPA-aligned consent handling, CTIA best practices, 10DLC readiness, and universal opt-out suppression. |
 | **CRM sync** | Bi-directional integration with HubSpot, GoHighLevel, Zoho, Pipedrive, Zendesk, and Salesforce. |
 
+## See it live
+
+The product demos itself. Submit the [contact form](https://textconvo.ai/contact-us) and you get a direct line to **Ria**, the TextConvo AI orchestrator &mdash; call her for a live voice demo, or text her and watch the SMS AI reply in real time. A human follows up within one business day, and the same form is how API credentials, a source key, and a webhook secret are issued.
+
+Handed a TextConvo QR code at an event or in a demo? Scanning it opens the same conversation. The form is simply the path that works for everyone.
+
 ## Start here
 
 | I want to&hellip; | Go to |
